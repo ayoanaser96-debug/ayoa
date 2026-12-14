@@ -79,7 +79,7 @@ export default function Portfolio() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <div className="min-h-screen bg-background">
+      <div className="relative z-10 min-h-screen bg-transparent">
       <motion.header 
         className="container mx-auto px-6 py-6"
         initial={{ opacity: 0, y: -20 }}

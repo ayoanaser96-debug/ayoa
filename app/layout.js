@@ -113,12 +113,18 @@ export default function RootLayout({ children }) {
       >
         <div
           aria-hidden="true"
-          className="pointer-events-none select-none fixed inset-0 z-30 bg-cover bg-no-repeat opacity-[0.08] mix-blend-multiply dark:mix-blend-screen"
-          style={{
-            backgroundImage: "url('/aya-profile.jpg')",
-            backgroundPosition: "center 20%",
-          }}
-        />
+          className="pointer-events-none select-none fixed inset-0 z-0 overflow-hidden"
+        >
+          <img
+            src="/aya-profile.jpg"
+            alt=""
+            className="w-full h-full object-cover"
+            style={{
+              opacity: 0.28,
+              objectPosition: "center 20%",
+            }}
+          />
+        </div>
         {children}
       </body>
     </html>
