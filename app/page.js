@@ -188,7 +188,7 @@ export default function Portfolio() {
                 whileHover={{ scale: 1.02 }}
                 transition={{ type: "spring", stiffness: 300 }}
               >
-                <img src="/Snapchat-1615063754.jpg" alt="Aya Naser" className="w-full h-full object-cover" />
+                <img src="/aya-profile.jpg" alt="Aya Naser" className="w-full h-full object-cover object-top" />
               </motion.div>
 
               <motion.a

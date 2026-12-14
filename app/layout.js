@@ -50,7 +50,7 @@ export const metadata = {
     siteName: "Aya Naser Portfolio",
     images: [
       {
-        url: "/Snapchat-1615063754.jpg",
+        url: "/aya-profile.jpg",
         width: 1200,
         height: 630,
         alt: "Aya Naser - Technical Lead",
@@ -61,7 +61,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Aya Naser | Co-founder & Technical Lead",
     description: "Co-founder and Technical Lead at UTU Engineer, building web, mobile and AI platforms. Based in Baghdad, Iraq.",
-    images: ["/Snapchat-1615063754.jpg"],
+    images: ["/aya-profile.jpg"],
   },
   robots: {
     index: true,
@@ -111,6 +111,14 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none select-none fixed inset-0 z-30 bg-cover bg-no-repeat opacity-[0.08] mix-blend-multiply dark:mix-blend-screen"
+          style={{
+            backgroundImage: "url('/aya-profile.jpg')",
+            backgroundPosition: "center 20%",
+          }}
+        />
         {children}
       </body>
     </html>
